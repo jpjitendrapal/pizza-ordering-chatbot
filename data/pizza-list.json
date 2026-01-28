@@ -1,0 +1,44 @@
+{
+  "pizzas": [
+    {
+      "id": "margherita",
+      "name": "Margherita",
+      "category": "veg",
+      "ingredients": ["tomato sauce", "mozzarella", "basil"]
+    },
+    {
+      "id": "farmhouse",
+      "name": "Farmhouse",
+      "category": "veg",
+      "ingredients": ["onion", "capsicum", "tomato", "mushroom"]
+    },
+    {
+      "id": "paneer_tikka",
+      "name": "Paneer Tikka",
+      "category": "veg",
+      "ingredients": ["paneer", "onion", "capsicum", "tikka sauce"]
+    },
+    {
+      "id": "pepperoni",
+      "name": "Pepperoni",
+      "category": "non-veg",
+      "ingredients": ["pepperoni", "mozzarella"]
+    },
+    {
+      "id": "chicken_tikka",
+      "name": "Chicken Tikka",
+      "category": "non-veg",
+      "ingredients": ["chicken tikka", "onion", "capsicum"]
+    }
+  ],
+  "sizes": ["small", "medium", "large"],
+  "crusts": ["hand_tossed", "thin_crust", "cheese_burst"],
+  "extra_toppings": [
+    "extra_cheese",
+    "olives",
+    "jalapenos",
+    "mushrooms",
+    "paneer",
+    "chicken"
+  ]
+}

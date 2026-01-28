@@ -1,0 +1,23 @@
+{
+  "name": "pizza-ordering-chatbot",
+  "version": "1.0.0",
+  "description": "A pizza ordering chatbot using Node.js",
+  "main": "src/chatbot.js",
+  "scripts": {
+    "start": "node src/chatbot.js",
+    "dev": "nodemon src/chatbot.js"
+  },
+  "keywords": [
+    "pizza",
+    "chatbot",
+    "ordering"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
