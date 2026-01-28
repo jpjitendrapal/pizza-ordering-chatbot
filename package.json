@@ -5,7 +5,9 @@
   "main": "src/chatbot.js",
   "scripts": {
     "start": "node src/chatbot.js",
-    "dev": "nodemon src/chatbot.js"
+    "llm": "node src/chatbot-llm.js",
+    "dev": "nodemon src/chatbot.js",
+    "dev:llm": "nodemon src/chatbot-llm.js"
   },
   "keywords": [
     "pizza",
@@ -15,7 +17,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "readline-sync": "^1.4.10"
+    "readline-sync": "^1.4.10",
+    "axios": "^1.6.2"
   },
   "devDependencies": {
     "nodemon": "^3.0.2"
