@@ -1,6 +1,7 @@
 {
   "name": "pizza-ordering-chatbot",
   "version": "1.0.0",
+  "type": "module",
   "description": "A pizza ordering chatbot using Node.js",
   "main": "src/chatbot.js",
   "scripts": {
@@ -17,10 +18,17 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "readline-sync": "^1.4.10",
-    "axios": "^1.6.2"
+    "axios": "^1.6.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^4.20.1",
+    "framer-motion": "^12.29.2",
+    "lucide-react": "^0.563.0",
+    "openai": "^4.104.0",
+    "readline-sync": "^1.4.10"
   },
   "devDependencies": {
+    "@types/cors": "^2.8.19",
     "nodemon": "^3.0.2"
   }
 }
